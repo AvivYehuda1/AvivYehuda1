@@ -24,21 +24,21 @@ An end-to-end agent for business insights.
 - Flags churn risk and turns the results into actionable insights
 - Checks outputs against a ground-truth set
 
-### 📚 StudyBuddy — AI Tutoring App
+### 📚 StudyBuddy - AI Tutoring App
 **Tech stack:** React, Firebase, Gemini, Groq
 
 A production tutoring app. Subject-specific prompts, auth, payments, and an admin dashboard.
 - The student gets graded hints and feedback on a submitted solution
 - Live: [studybuddyil.web.app](https://studybuddyil.web.app)
 
-### 🚚 VANTIX — Delivery Platform
+### 🚚 VANTIX - Delivery Platform
 **Tech stack:** React, TypeScript, Firebase, Node.js
 
 A logistics platform in production.
 - Real-time notifications, workflow automation, and billing
 - Cloud Functions across a multi-party system
 
-## 🧪 AI Evaluation — Outlier | 2023–Present
+## 🧪 AI Evaluation - Outlier | 2023–Present
 
 - Author about 25–30 prompts a week on advanced mathematics and code analysis
 - Contributed structured feedback to the Cypher RLHF project (RLHF and DPO)
