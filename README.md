@@ -1,37 +1,55 @@
 # Hi there, I'm Aviv! 👋
 
-### Software & AI Developer | GenAI & Agents Specialist
+### AI Engineer | LLM Products & Model Evaluation
 
-I am a **Mathematics and Computer Science graduate from Tel Aviv University**, combining strong algorithmic foundations with hands-on experience in **Generative AI**, **Python development**, and **Data Engineering**.
+I am a **Mathematics and Computer Science graduate from Tel Aviv University**, combining strong algorithmic foundations with hands-on experience building **LLM-powered products** and evaluating model behavior.
 
-Currently focusing on building **Autonomous AI Agents**, integrating LLMs with structured data (SQL), and optimizing model performance through advanced **Prompt Engineering**.
+Currently working as a freelance **AI Evaluator & Prompt Engineer**, and building production products around **agents**, **RAG**, and **full-stack delivery**.
 
 ## 🔧 Tech Stack & Skills
 
-- **Programming Languages**: Python, Java, C, SQL
-- **AI & GenAI**: LLMs Integration, AI Agents, RAG, Prompt Engineering, RLHF
-- **Data & Science**: Pandas, NumPy, Matplotlib, Scikit-learn
-- **Core Competencies**: Algorithmic Problem Solving, Data Analysis, OOP
-- **Tools**: Git, Cursor AI, Linux, Postman
-  
-## 🚀 Featured Project
+- **Languages**: Python, TypeScript, JavaScript, SQL, Java, C
+- **AI**: LLMs, AI Agents, RAG, LangChain, Prompt Engineering, RLHF, DPO, LLM Evaluation
+- **Data**: Pandas, NumPy, scikit-learn
+- **Product**: React, Node.js, Firebase (Auth, Firestore, Cloud Functions)
+- **Tools**: Git, Cursor, Linux
 
-### 🤖 Autonomous AI Sales Agent
-**Tech Stack:** Python, SQL, LLM APIs (OpenAI/Gemini), Pandas, RAG.
+## 🚀 Products
 
-An end-to-end autonomous agent designed to automate business intelligence tasks.
-- **Data Retrieval:** Connects to SQL databases to fetch raw sales data.
-- **Analysis:** Uses Python (Pandas) to analyze trends and identify churn risks.
-- **GenAI Integration:** Synthesizes data into actionable business insights using LLMs and RAG methodologies.
+### 🤖 Autonomous AI Agent
+**Tech stack:** Python, LangChain, SQL, Pandas, RAG
 
----
+An end-to-end agent for business insights.
+- Connects to a SQL database and analyzes sales data with Pandas
+- Flags churn risk and turns the results into actionable insights
+- Checks outputs against a ground-truth set
+
+### 📚 StudyBuddy — AI Tutoring App
+**Tech stack:** React, Firebase, Gemini, Groq
+
+A production tutoring app. Subject-specific prompts, auth, payments, and an admin dashboard.
+- The student gets graded hints and feedback on a submitted solution
+- Live: [studybuddyil.web.app](https://studybuddyil.web.app)
+
+### 🚚 VANTIX — Delivery Platform
+**Tech stack:** React, TypeScript, Firebase, Node.js
+
+A logistics platform in production.
+- Real-time notifications, workflow automation, and billing
+- Cloud Functions across a multi-party system
+
+## 🧪 AI Evaluation — Outlier | 2023–Present
+
+- Author about 25–30 prompts a week on advanced mathematics and code analysis
+- Contributed structured feedback to the Cypher RLHF project (RLHF and DPO)
+- Designed an evaluation for a nested-loop failure, with an estimated 15–20% gain in time-complexity accuracy
 
 ## 🛠️ Academic Projects (Tel Aviv University)
 
-- **[SymNMF Clustering Algorithm](https://github.com/AvivYehuda1/SymNMF-clustering-algorithm-Software-Project)**: A high-performance clustering library implemented in **C** and **Python**, utilizing Symmetric Non-negative Matrix Factorization. Outperformed K-means on complex datasets.
-- **[Ray Tracing Engine](https://github.com/AvivYehuda1/Ray-Tracing)**: A 3D rendering engine built from scratch in **Python**, implementing recursive algorithms for realistic lighting, shadows, and reflections.
-- **[GrabCut & Poisson Blending](https://github.com/AvivYehuda1/GrabCut-and-Poisson-blending)**: Advanced image processing project implementing foreground extraction and seamless image compositing.
-- 
+- **[SymNMF Clustering Algorithm](https://github.com/AvivYehuda1/SymNMF-clustering-algorithm-Software-Project)**: Clustering in **C** and **Python**. Outperformed K-means on silhouette score on complex data.
+- **[Ray Tracing Engine](https://github.com/AvivYehuda1/Ray-Tracing)**: A renderer built from scratch in **Python**, with recursive lighting, shadows, and reflections.
+- **[GrabCut & Poisson Blending](https://github.com/AvivYehuda1/GrabCut-and-Poisson-blending)**: Foreground extraction and seamless compositing in **Python**.
+
 ## 🌐 Connect With Me
 - **LinkedIn**: [Aviv Yehuda](https://www.linkedin.com/in/avivyehuda/)
 - **Email**: [avivty66@gmail.com](mailto:avivty66@gmail.com)
