@@ -37,6 +37,7 @@ A production tutoring app. Subject-specific prompts, auth, payments, and an admi
 A logistics platform in production.
 - Real-time notifications, workflow automation, and billing
 - Cloud Functions across a multi-party system
+- Live: [vantix-partners.web.app](https://vantix-partners.web.app)
 
 ## 🧪 AI Evaluation - Outlier | 2023–Present
 
