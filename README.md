@@ -41,6 +41,14 @@ Structured RAG agent on a SQL DB — analyzes sales data, flags churn risk, and 
 - Cypher RLHF project: structured feedback for fine-tuning pipelines (RLHF / DPO)
 - Evaluation methodology for nested-loop misclassification — estimated 15–20% improvement in time-complexity analysis accuracy
 
+## Research
+
+**Evaluating Policy Patches on Mythos01, a Live Economic-Game Agent**  
+Accepted - GLEE Competition Proceedings, IAB Workshop @ NeurIPS 2026 (PMLR)  
+[OpenReview](https://openreview.net/forum?id=qYlpbZmQDF)
+
+Observational case study of a deterministic rule-based agent (~87k live games): rating curves as deployment evidence, and why concurrent policy comparisons are needed before causal claims about patches.
+
 ## Academic Projects (Tel Aviv University)
 
 - **[SymNMF Clustering](https://github.com/AvivYehuda1/SymNMF-clustering-algorithm-Software-Project)** — C / Python; outperformed K-means on silhouette score on complex data
