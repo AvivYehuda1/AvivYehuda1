@@ -1,56 +1,53 @@
-# Hi there, I'm Aviv! 👋
+# Hi, I'm Aviv
 
-### AI Engineer | LLM Products & Model Evaluation
+### AI & Full-Stack Engineer | LLM Products & Evaluation
 
-I am a **Mathematics and Computer Science graduate from Tel Aviv University**, combining strong algorithmic foundations with hands-on experience building **LLM-powered products** and evaluating model behavior.
+I build **LLM-powered products** and full-stack apps end-to-end — from architecture to production. Hands-on with **RAG agents**, **LLM evaluation**, multi-model fallbacks, and shipping systems with auth, payments, and realtime.
 
-Currently working as a freelance **AI Evaluator & Prompt Engineer**, and building production products around **agents**, **RAG**, and **full-stack delivery**.
+B.Sc in Mathematics & Computer Science, Tel Aviv University.
 
-## 🔧 Tech Stack & Skills
+## Tech Stack
 
 - **Languages**: Python, TypeScript, JavaScript, SQL, Java, C
-- **AI**: LLMs, AI Agents, RAG, LangChain, Prompt Engineering, RLHF, DPO, LLM Evaluation
+- **AI**: LLMs, AI Agents, RAG, LangChain, RLHF, DPO, LLM Evaluation, Prompt Engineering
 - **Data**: Pandas, NumPy, scikit-learn
 - **Product**: React, Node.js, Firebase (Auth, Firestore, Cloud Functions)
 - **Tools**: Git, Cursor, Linux
 
-## 🚀 Products
+## Products
 
-### 🤖 Autonomous AI Agent
-**Tech stack:** Python, LangChain, SQL, Pandas, RAG
+### VANTIX – Delivery Platform
+**Tech:** React, TypeScript, Firebase, Node.js
 
-An end-to-end agent for business insights.
-- Connects to a SQL database and analyzes sales data with Pandas
-- Flags churn risk and turns the results into actionable insights
-- Checks outputs against a ground-truth set
+Production logistics platform with live dispatch, Partner API for marketplace clients, billing/credits, tracking, and courier workflows.
+- Live: [vantixpartner.com](https://vantixpartner.com)
 
-### 📚 StudyBuddy - AI Tutoring App
-**Tech stack:** React, Firebase, Gemini, Groq
+### StudyBuddy – AI Tutoring App
+**Tech:** React, Firebase, Gemini, Groq
 
-A production tutoring app. Subject-specific prompts, auth, payments, and an admin dashboard.
-- The student gets graded hints and feedback on a submitted solution
+Production tutoring app with multi-model fallback, structured outputs, auth, payments, and admin tools.
 - Live: [studybuddyil.web.app](https://studybuddyil.web.app)
 
-### 🚚 VANTIX - Delivery Platform
-**Tech stack:** React, TypeScript, Firebase, Node.js
+### Autonomous AI Agent for Business Insights
+**Tech:** Python, LangChain, SQL, Pandas, RAG
 
-A logistics platform in production.
-- Real-time notifications, workflow automation, and billing
-- Cloud Functions across a multi-party system
-- Live: [vantix-partners.web.app](https://vantix-partners.web.app)
+Structured RAG agent on a SQL DB — analyzes sales data, flags churn risk, and validates outputs against a ground-truth set.
 
-## 🧪 AI Evaluation - Outlier | 2023–Present
+## LLM Evaluation – Outlier | 2023–Present
 
-- Author about 25–30 prompts a week on advanced mathematics and code analysis
-- Contributed structured feedback to the Cypher RLHF project (RLHF and DPO)
-- Designed an evaluation for a nested-loop failure, with an estimated 15–20% gain in time-complexity accuracy
+**LLM Evaluation Specialist – Mathematics & Code**
 
-## 🛠️ Academic Projects (Tel Aviv University)
+- Deep work on LLM failure modes and evaluation criteria across math and code tasks
+- Cypher RLHF project: structured feedback for fine-tuning pipelines (RLHF / DPO)
+- Evaluation methodology for nested-loop misclassification — estimated 15–20% improvement in time-complexity analysis accuracy
 
-- **[SymNMF Clustering Algorithm](https://github.com/AvivYehuda1/SymNMF-clustering-algorithm-Software-Project)**: Clustering in **C** and **Python**. Outperformed K-means on silhouette score on complex data.
-- **[Ray Tracing Engine](https://github.com/AvivYehuda1/Ray-Tracing)**: A renderer built from scratch in **Python**, with recursive lighting, shadows, and reflections.
-- **[GrabCut & Poisson Blending](https://github.com/AvivYehuda1/GrabCut-and-Poisson-blending)**: Foreground extraction and seamless compositing in **Python**.
+## Academic Projects (Tel Aviv University)
 
-## 🌐 Connect With Me
-- **LinkedIn**: [Aviv Yehuda](https://www.linkedin.com/in/avivyehuda/)
+- **[SymNMF Clustering](https://github.com/AvivYehuda1/SymNMF-clustering-algorithm-Software-Project)** — C / Python; outperformed K-means on silhouette score on complex data
+- **[Ray Tracing Engine](https://github.com/AvivYehuda1/Ray-Tracing)** — Python renderer with lighting, shadows, reflections
+- **[GrabCut & Poisson Blending](https://github.com/AvivYehuda1/GrabCut-and-Poisson-blending)** — segmentation and seamless compositing in Python
+
+## Connect
+
+- **LinkedIn**: [avivyehuda](https://www.linkedin.com/in/avivyehuda/)
 - **Email**: [avivty66@gmail.com](mailto:avivty66@gmail.com)
